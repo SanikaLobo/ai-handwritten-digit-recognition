@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Temporary images
+drawing.png
+cropped.png
+
+# VS Code settings
+.vscode/
+
+# Dataset
+data/
